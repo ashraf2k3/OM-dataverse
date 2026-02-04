@@ -1,0 +1,32 @@
+{
+  "name": "om-dataverse",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/ashraf2k3/OM-dataverse#readme",
+  "bugs": {
+    "url": "https://github.com/ashraf2k3/OM-dataverse/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ashraf2k3/OM-dataverse.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "extract:selectors": "npx ts-node scripts/extractSelectors.ts",
+    "test": "npx playwright test"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.71.2",
+    "@google/generative-ai": "^0.21.0",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^25.0.9",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}

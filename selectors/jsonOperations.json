@@ -1,0 +1,18 @@
+{
+  "upload": {
+    "uploadBtn": "button:has-text('Upload')",
+    "uploadJsonBtn": "button:has-text('Upload JSON')",
+    "fileInput": "input[type='file']",
+    "datasetLinkInput": "input[placeholder*='dataset link']",
+    "submitUploadBtn": "button:has-text('Submit')",
+    "uploadSuccessNotification": "[data-testid='upload-success']",
+    "uploadErrorNotification": "[data-testid='upload-error']",
+    "uploadProgressBar": "[data-testid='upload-progress']"
+  },
+  "download": {
+    "downloadBtn": "button:has-text('Download')",
+    "downloadJsonBtn": "button:has-text('Download JSON')",
+    "downloadSuccessNotification": "[data-testid='download-success']",
+    "downloadErrorNotification": "[data-testid='download-error']"
+  }
+}

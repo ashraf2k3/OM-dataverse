@@ -1,0 +1,33 @@
+{
+  "annotationWindow": {
+    "annotationCanvas": "[data-testid='annotation-canvas']",
+    "imageContainer": "[data-testid='annotation-image']",
+    "taxonomyPanel": "[data-testid='taxonomy-panel']",
+    "taxonomyList": "[data-testid='taxonomy-list']",
+    "taxonomyItem": "[data-testid='taxonomy-item']",
+    "selectTaxonomyBtn": "button:has-text('Select')"
+  },
+  "annotationTools": {
+    "drawTool": "button[data-testid='draw-tool']",
+    "rectangleTool": "button[data-testid='rectangle-tool']",
+    "polygonTool": "button[data-testid='polygon-tool']",
+    "measureTool": "button[data-testid='measure-tool']",
+    "undoBtn": "button[aria-label='Undo']",
+    "redoBtn": "button[aria-label='Redo']"
+  },
+  "annotationList": {
+    "annotationsList": "[data-testid='annotations-list']",
+    "annotationItem": "[data-testid='annotation-item']",
+    "hideAnnotationBtn": "button[aria-label='Hide']",
+    "showAnnotationBtn": "button[aria-label='Show']",
+    "deleteAnnotationBtn": "button[aria-label='Delete']",
+    "deleteAllBtn": "button:has-text('Delete All')",
+    "hideAllBtn": "button:has-text('Hide All')",
+    "showAllBtn": "button:has-text('Show All')"
+  },
+  "annotationVisibility": {
+    "visibilityToggle": "[data-testid='visibility-toggle']",
+    "hiddenIndicator": "[data-testid='hidden-indicator']",
+    "visibleIndicator": "[data-testid='visible-indicator']"
+  }
+}

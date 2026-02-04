@@ -1,0 +1,55 @@
+{
+  "imageGrid": {
+    "gridContainer": "[data-testid='image-grid']",
+    "imageCard": "[data-testid='image-card']",
+    "imageCheckbox": "[data-testid='image-checkbox']",
+    "selectedCount": "[data-testid='selected-count']",
+    "selectAllBtn": "button:has-text('Select All')",
+    "deselectAllBtn": "button:has-text('Deselect All')"
+  },
+  "imageStatus": {
+    "statusFilter": "[data-testid='status-filter']",
+    "activityStatus": "option:has-text('Activity')",
+    "reviewStatus": "option:has-text('Review')",
+    "acceptedStatus": "option:has-text('Accepted')",
+    "rejectedStatus": "option:has-text('Rejected')",
+    "statusBadge": "[data-testid='status-badge']"
+  },
+  "filters": {
+    "labelFilter": "[data-testid='label-filter']",
+    "patientIdFilter": "[data-testid='patient-id-filter']",
+    "labelDropdown": "[data-testid='label-dropdown']",
+    "patientIdInput": "input[placeholder*='Patient ID']",
+    "applyFilterBtn": "button:has-text('Apply')",
+    "clearFilterBtn": "button:has-text('Clear')"
+  },
+  "pagination": {
+    "pageGrid": "[data-testid='page-grid']",
+    "pageNumberInput": "input[data-testid='page-number']",
+    "imagesPerPageDropdown": "[data-testid='images-per-page']",
+    "prevPageBtn": "button:has-text('Previous')",
+    "nextPageBtn": "button:has-text('Next')",
+    "totalPages": "[data-testid='total-pages']"
+  },
+  "search": {
+    "imageSearchInput": "input[placeholder*='Search image']",
+    "filepathSearchInput": "input[placeholder*='filepath']",
+    "searchBtn": "button:has-text('Search')",
+    "searchResults": "[data-testid='search-results']"
+  },
+  "imagePreview": {
+    "previewPanel": "[data-testid='image-preview']",
+    "previewImage": "[data-testid='preview-image']",
+    "closePreviewBtn": "button[aria-label='Close preview']",
+    "zoomInBtn": "button[aria-label='Zoom in']",
+    "zoomOutBtn": "button[aria-label='Zoom out']"
+  },
+  "tagging": {
+    "tagPanel": "[data-testid='tag-panel']",
+    "availableLabels": "[data-testid='available-labels']",
+    "labelCheckbox": "[data-testid='label-checkbox']",
+    "applyTagsBtn": "button:has-text('Apply Tags')",
+    "removeTagBtn": "button:has-text('Remove')",
+    "appliedTags": "[data-testid='applied-tags']"
+  }
+}

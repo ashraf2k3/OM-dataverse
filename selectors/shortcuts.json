@@ -1,0 +1,13 @@
+{
+  "navigation": {
+    "nextImageKey": "ArrowRight",
+    "prevImageKey": "ArrowLeft",
+    "selectImageKey": "Space",
+    "selectRowKey": "Shift+ArrowDown"
+  },
+  "display": {
+    "shortcutHelpBtn": "button[aria-label='Keyboard shortcuts']",
+    "shortcutModal": "[data-testid='shortcut-modal']",
+    "closeShortcutModal": "button[aria-label='Close']"
+  }
+}

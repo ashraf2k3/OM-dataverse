@@ -1,0 +1,53 @@
+{
+  "sessionManagement": {
+    "createEpicBtn": "button:has-text('Create Epic')",
+    "createProjectBtn": "button:has-text('Create Project')",
+    "createSessionBtn": "button:has-text('Create Session')",
+    "epicNameInput": "input[name='epicName']",
+    "projectNameInput": "input[name='projectName']",
+    "sessionNameInput": "input[name='sessionName']",
+    "epicList": "[data-testid='epic-list']",
+    "projectList": "[data-testid='project-list']",
+    "sessionList": "[data-testid='session-list']",
+    "editBtn": "button:has-text('Edit')",
+    "deleteBtn": "button:has-text('Delete')",
+    "saveBtn": "button:has-text('Save')",
+    "cancelBtn": "button:has-text('Cancel')",
+    "confirmDeleteBtn": "button:has-text('Confirm')",
+    "sessionTypeDropdown": "[data-testid='session-type']",
+    "labellingType": "option:has-text('Labelling')",
+    "annotationType": "option:has-text('Annotation')",
+    "measurementType": "option:has-text('Measurement')",
+    "checklistType": "option:has-text('Checklist')"
+  },
+  "sessionDetails": {
+    "memberSection": "[data-testid='members-section']",
+    "reviewerSection": "[data-testid='reviewers-section']",
+    "addMemberBtn": "button:has-text('Add Member')",
+    "addReviewerBtn": "button:has-text('Add Reviewer')",
+    "memberDropdown": "[data-testid='member-dropdown']",
+    "reviewerDropdown": "[data-testid='reviewer-dropdown']",
+    "labelsSection": "[data-testid='labels-section']",
+    "taxonomiesSection": "[data-testid='taxonomies-section']",
+    "sopSection": "[data-testid='sop-section']",
+    "addLabelBtn": "button:has-text('Add Label')",
+    "addTaxonomyBtn": "button:has-text('Add Taxonomy')",
+    "addSopBtn": "button:has-text('Add SOP')"
+  },
+  "labelTaxonomy": {
+    "labelNameInput": "input[name='labelName']",
+    "taxonomyNameInput": "input[name='taxonomyName']",
+    "labelColorPicker": "[data-testid='label-color']",
+    "taxonomyTree": "[data-testid='taxonomy-tree']",
+    "predefinedLabels": "[data-testid='predefined-labels']",
+    "predefinedTaxonomies": "[data-testid='predefined-taxonomies']",
+    "applyToSessionBtn": "button:has-text('Apply to Session')"
+  },
+  "structures": {
+    "checklistContainer": "[data-testid='checklist-container']",
+    "addChecklistItemBtn": "button:has-text('Add Item')",
+    "checklistItemInput": "input[name='checklistItem']",
+    "checklistItemCheckbox": "input[type='checkbox']",
+    "updateChecklistBtn": "button:has-text('Update Checklist')"
+  }
+}

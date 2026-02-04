@@ -1,0 +1,22 @@
+{
+  "imageControls": {
+    "manipulationPanel": "[data-testid='image-manipulation']",
+    "contrastSlider": "input[data-testid='contrast-slider']",
+    "brightnessSlider": "input[data-testid='brightness-slider']",
+    "zoomInBtn": "button[aria-label='Zoom in']",
+    "zoomOutBtn": "button[aria-label='Zoom out']",
+    "flipHorizontalBtn": "button[aria-label='Flip horizontal']",
+    "flipVerticalBtn": "button[aria-label='Flip vertical']",
+    "invertBtn": "button[aria-label='Invert']",
+    "rotateLeftBtn": "button[aria-label='Rotate left']",
+    "rotateRightBtn": "button[aria-label='Rotate right']",
+    "resetBtn": "button:has-text('Reset')"
+  },
+  "comments": {
+    "commentsPanel": "[data-testid='comments-panel']",
+    "commentInput": "textarea[data-testid='comment-input']",
+    "submitCommentBtn": "button:has-text('Submit')",
+    "commentsList": "[data-testid='comments-list']",
+    "commentItem": "[data-testid='comment-item']"
+  }
+}

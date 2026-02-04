@@ -1,0 +1,17 @@
+{
+  "qcActions": {
+    "submitForReviewBtn": "button:has-text('Submit for Review')",
+    "reviewPanel": "[data-testid='review-panel']",
+    "acceptBtn": "button:has-text('Accept')",
+    "rejectBtn": "button:has-text('Reject')",
+    "reviewNotesInput": "textarea[data-testid='review-notes']",
+    "confirmSubmitBtn": "button:has-text('Confirm')",
+    "cancelSubmitBtn": "button:has-text('Cancel')"
+  },
+  "qcStatus": {
+    "pendingReview": "[data-testid='pending-review']",
+    "reviewedCount": "[data-testid='reviewed-count']",
+    "acceptedCount": "[data-testid='accepted-count']",
+    "rejectedCount": "[data-testid='rejected-count']"
+  }
+}

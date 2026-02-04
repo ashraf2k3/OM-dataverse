@@ -1,0 +1,17 @@
+{
+  "loginFlow": {
+    "email": "#username",
+    "password": "#password",
+    "captchaInput": "input[name='captcha']",
+    "captchaImage": "img[alt*='captcha'], img.captcha-image, [data-testid='captcha-image']",
+    "continueBtn": "button[type='submit'], button[name='action']",
+    "forgotPassword": "a[href*='reset-password'], a:has-text('Forgot password')",
+    "passwordToggle": "button[data-action='toggle'], [data-action='toggle-password']",
+    "emailError": "#error-cs-username-required",
+    "passwordError": "#error-cs-password-required",
+    "captchaError": "#error-cs-captcha-required",
+    "welcomeHeading": "h1, .title",
+    "originHealthLogo": "img[alt*='Origin'], .logo img",
+    "logout": "button:has-text('Log out'), a:has-text('Log out'), span:has-text('Log out')"
+  }
+}
